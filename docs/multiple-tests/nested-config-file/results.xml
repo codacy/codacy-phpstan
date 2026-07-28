@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<checkstyle version="4.3">
+  <file name="Sample.php">
+    <error source="binaryOp.invalid" line="4" message="Binary operation &quot;+&quot; between 1 and 'not a number' results in an error." severity="warning" />
+  </file>
+</checkstyle>

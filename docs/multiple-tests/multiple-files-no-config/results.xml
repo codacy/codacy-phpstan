@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<checkstyle version="4.3">
+  <file name="A.php">
+    <error source="argument.type" line="8" message="Parameter #1 $name of function greet expects string, int given." severity="warning" />
+  </file>
+  <file name="B.php">
+    <error source="deadCode.unreachable" line="6" message="Unreachable statement - code above always terminates." severity="warning" />
+  </file>
+</checkstyle>

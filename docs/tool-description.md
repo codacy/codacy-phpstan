@@ -1,0 +1,1 @@
+PHPStan finds bugs in your PHP code without running it — undefined variables, incorrect types, dead code, and hundreds of other error classes are caught before your tests ever run. [Learn more](https://phpstan.org/)
